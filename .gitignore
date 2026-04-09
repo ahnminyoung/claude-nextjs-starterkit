@@ -1,0 +1,29 @@
+# 의존성
+/node_modules
+
+# Next.js 빌드 결과물
+/.next/
+/out/
+
+# 환경 변수
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 디버그 로그
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 타입 선언 (자동 생성)
+next-env.d.ts
